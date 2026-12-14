@@ -244,10 +244,8 @@ extend:
   metaDescription: "Monitor real-time environmental data with Kestra, detect temperature and humidity anomalies via Python, and trigger automated Slack alerts."
   tags:
     - Data
-    - Alerting
   subTags:
-    - Monitoring
-    - Python
+    - Monitoring & Alerting
   ee: false
   demo: false
   description: |
